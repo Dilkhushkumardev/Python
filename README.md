@@ -1,176 +1,244 @@
+<a id="top"></a>
 <div align="center">
 
-# 🐍 Python Practice, Practicals & Animations
+<!-- Animated Wave Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,50:1E3A8A,100:FFD43B&height=200&section=header&text=Python%20Workspace&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Animations%20%E2%80%A2%20Practicals%20%E2%80%A2%20Games%20%E2%80%A2%20Pattern%20Mastery&descAlignY=62&descSize=18" width="100%" alt="Python Workspace Banner" />
 
-**A curated collection of Python fundamentals, pattern programs, college practicals, mini-games, and colorful `turtle` graphics.**
+<!-- Dynamic Typing Subtitle -->
+<a href="https://github.com/Dilkhush-30/Python">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+Dilkhush's+Python+Repository+%F0%9F%90%8D;Creative+Turtle+Graphics+%26+Galaxy+Animations+%F0%9F%8C%8C;Classic+Snake+Game+%26+Pattern+Challenges+%F0%9F%8E%AE;College+Practicals+%26+Everyday+Coding+Practice+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
 
-[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Turtle Graphics](https://img.shields.io/badge/Graphics-Turtle-2E8B57?style=for-the-badge&logo=python&logoColor=white)](#1-turtle-animations-animation)
-[![Programs](https://img.shields.io/badge/Scripts-31%20Active%20%2B%208%20Upcoming-orange?style=for-the-badge)](#repository-structure)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Dilkhush--30%2FPython-181717?style=for-the-badge&logo=github)](https://github.com/Dilkhush-30/Python)
+<br />
+
+<!-- Badges -->
+![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Turtle](https://img.shields.io/badge/Turtle_Graphics-Built--in-2E8B57?style=for-the-badge&logo=python&logoColor=white)
+![Solved](https://img.shields.io/badge/Practice_Progress-22%2F30_(73%25)-F59E0B?style=for-the-badge)
+![Repo](https://img.shields.io/github/repo-size/Dilkhush-30/Python?style=for-the-badge&color=6366F1&label=Repo%20Size)
+![Last Commit](https://img.shields.io/github/last-commit/Dilkhush-30/Python?style=for-the-badge&color=10B981)
+
+<br /><br />
+
+<!-- Quick Navigation -->
+<p>
+  <a href="#-featured-showcase"><b>🌟 Showcase</b></a> •
+  <a href="#-repository-structure"><b>📂 Structure</b></a> •
+  <a href="#-turtle-animations"><b>🎨 Animations</b></a> •
+  <a href="#-practical-questions"><b>🧪 Practicals</b></a> •
+  <a href="#-practice-questions"><b>📘 Practice</b></a> •
+  <a href="#-getting-started"><b>🚀 Quick Start</b></a>
+</p>
 
 </div>
 
 ---
 
-## ✨ Highlights
+## 🌟 Featured Showcase
 
-- 🎨 **Creative `turtle` Animations** — Animated galaxy with drifting stars, rainbow HSV geometric patterns, heart curves, and scenic animations.
-- 🐍 **Classic Snake Game** — Interactive keyboard-controlled (`Up`, `Down`, `Left`, `Right`) Turtle Snake game with screen wrapping.
-- 📐 **Logic & Pattern Mastery** — Star pyramids, diamonds, inverted number triangles, string growth patterns, primes, factorials, and matrix addition.
-- 🛠️ **Utility & API Experiments** — Formatted terminal tables (`prettytable`), calendar generation, and geolocation/phone lookup experiments.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌌 Animated Galaxy (<code>Animation_4.py</code>)</h3>
+      <p>Renders a multi-colored spiral galaxy (cyan, blue, magenta, purple, white) surrounded by <b>60 twinkling stars</b> drifting continuously across a dark canvas.</p>
+      <code>python Animation/Animation_4.py</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🐍 Classic Snake Game (<code>question_number_9.py</code>)</h3>
+      <p>A playable <b>500×500</b> arcade Snake game built purely with Python's <code>turtle</code> & <code>random</code> modules—featuring arrow-key controls and seamless screen wrapping.</p>
+      <code>python practice_question.py/question_number_9.py</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌈 Rainbow HSV Spiro (<code>Animation_3.py</code>)</h3>
+      <p>Uses <code>colorsys.hsv_to_rgb</code> to smoothly shift through rainbow hues while drawing filled geometric polygons with dynamic step growth.</p>
+      <code>python Animation/Animation_3.py</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Terminal Table & Patterns (<code>question_number_21.py</code>)</h3>
+      <p>Formats structured student semester marks into crisp ASCII tables using <code>PrettyTable</code>, alongside 11 classic star, number, and word pattern programs.</p>
+      <code>python practice_question.py/question_number_21.py</code>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>👀 Peek at Sample Outputs (Patterns & Table)</b></summary>
+
+```text
+   Star Pyramid (Q2)          Python Pyramid (Q18)          Student Table (Q21)
+         *                     P                       +----------+----------+---------+-------+
+       * * *                   Py                      |   Name   | Semester | Subject | Marks |
+     * * * * *                 Pyt                     +----------+----------+---------+-------+
+   * * * * * * *               Pyth                    | Dilkhush |   4th    |   DBMS  |   55  |
+                               Pytho                   |   Alka   |   4th    |   DSA   |   32  |
+                               Python                  | Anupriya |   4th    |   O.S   |   36  |
+                                                       +----------+----------+---------+-------+
+```
+
+</details>
 
 ---
 
 ## 📂 Repository Structure
 
 ```text
-Python/
-├── Animation/                  # 5 visual Turtle graphics & animation scripts
-│   ├── Animation_1.py
-│   ├── Animation_2.py
-│   ├── Animation_3.py
-│   ├── Animation_4.py
-│   └── Animation_5.py
-│
-├── practical_question.py/      # 4 college practical assignment programs
-│   ├── practical_question_1.py
-│   ├── practical_question_2.py
-│   ├── practical_question_3.py
-│   └── practical_question_4.py
-│
-├── practice_question.py/       # 30 practice slots (22 solved, 23–30 upcoming)
-│   ├── question_number_1.py ... question_number_22.py
-│   └── question_number_23.py ... question_number_30.py  (placeholders)
-│
-└── README.md
+📦 Python/
+ ┣ 📂 Animation/                  # 🎨 5 Turtle graphics & animation scripts
+ ┃ ┣ 📜 Animation_1.py            #    ❤️ Parametric Heart Curve
+ ┃ ┣ 📜 Animation_2.py            #    🌀 Yellow Spiral Loop
+ ┃ ┣ 📜 Animation_3.py            #    🌈 Rainbow HSV Geometric Art
+ ┃ ┣ 📜 Animation_4.py            #    🌌 Animated Galaxy & Moving Stars
+ ┃ ┗ 📜 Animation_5.py            #    🐢 Cute Turtle & Sun Scene
+ ┣ 📂 practical_question.py/      # 🧪 4 College practical programs
+ ┃ ┣ 📜 practical_question_1.py   #    ∑ Harmonic Series Sum
+ ┃ ┣ 📜 practical_question_2.py   #    ∑ Harmonic Series (Compact)
+ ┃ ┣ 📜 practical_question_3.py   #    🔢 3×3 Matrix Addition
+ ┃ ┗ 📜 practical_question_4.py   #    🔁 String Palindrome Checker
+ ┣ 📂 practice_question.py/       # 📘 30 Practice problem slots (22 active + 8 upcoming)
+ ┃ ┣ 📜 question_number_1..22.py  #    ✅ Logic, Patterns, Snake Game & APIs
+ ┃ ┗ 📜 question_number_23..30.py #    ⏳ Reserved for upcoming challenges
+ ┗ 📜 README.md
 ```
 
 ---
 
-## 🗂️ What's Inside
+## 🎨 Turtle Animations
 
-### 1. Turtle Animations (`Animation/`)
+> [!TIP]
+> All files in `Animation/` use Python's built-in `turtle` module—no `pip install` needed!
 
-| File | Description | Highlights |
-| :--- | :--- | :--- |
-| [`Animation_1.py`](Animation/Animation_1.py) | **Heart Curve Art** | Plots parametric heart coordinates with `math` & `turtle` |
-| [`Animation_2.py`](Animation/Animation_2.py) | **Spiral Circle Loop** | Yellow geometric spiral curve on a black canvas |
-| [`Animation_3.py`](Animation/Animation_3.py) | **Rainbow Geometric Spiro** | Uses `colorsys.hsv_to_rgb` for smooth rainbow color transitions |
-| [`Animation_4.py`](Animation/Animation_4.py) | **Animated Galaxy** | Multi-color spiral galaxy with 60 continuously drifting stars |
-| [`Animation_5.py`](Animation/Animation_5.py) | **Cute Animal Scene** | Moving green turtle across a sunlit sky-blue landscape |
-
----
-
-### 2. Practical Questions (`practical_question.py/`)
-
-| File | Topic | What It Does |
-| :--- | :--- | :--- |
-| [`practical_question_1.py`](practical_question.py/practical_question_1.py) | Harmonic Series | Computes the decimal sum $1 + \frac{1}{2} + \frac{1}{3} + \dots + \frac{1}{n}$ |
-| [`practical_question_2.py`](practical_question.py/practical_question_2.py) | Harmonic Series (Compact) | Streamlined prompt version of the harmonic series sum |
-| [`practical_question_3.py`](practical_question.py/practical_question_3.py) | Matrix Addition | Adds two $3 \times 3$ matrices using nested `for` loops |
-| [`practical_question_4.py`](practical_question.py/practical_question_4.py) | Palindrome Checker | Checks whether a user-entered string reads the same backwards |
+| # | Script | Visual Effect | Key Modules |
+| :-: | :--- | :--- | :--- |
+| `01` | [`Animation_1.py`](Animation/Animation_1.py) | ❤️ **Parametric Heart** — Draws a red mathematical heart on a black background | `turtle`, `math` |
+| `02` | [`Animation_2.py`](Animation/Animation_2.py) | 🌀 **Spiral Circles** — Flowing yellow curved circle pattern | `turtle` |
+| `03` | [`Animation_3.py`](Animation/Animation_3.py) | 🌈 **Rainbow Spirograph** — Color-cycling polygon fills via HSV interpolation | `turtle`, `colorsys` |
+| `04` | [`Animation_4.py`](Animation/Animation_4.py) | 🌌 **Animated Galaxy** — Spiral nebula with 60 animated drifting stars | `turtle`, `random`, `math` |
+| `05` | [`Animation_5.py`](Animation/Animation_5.py) | 🐢 **Cute Animal Scene** — Animated green turtle walking under a bright sun | `turtle`, `time` |
 
 ---
 
-### 3. Practice Questions (`practice_question.py/`)
+## 🧪 Practical Questions
 
-<details>
-<summary><b>🔢 Core Python & Math Programs (6 scripts)</b></summary>
+| # | Script | Topic | Description |
+| :-: | :--- | :--- | :--- |
+| `01` | [`practical_question_1.py`](practical_question.py/practical_question_1.py) | **Harmonic Series** | Calculates the decimal sum $1 + \frac{1}{2} + \frac{1}{3} + \dots + \frac{1}{n}$ |
+| `02` | [`practical_question_2.py`](practical_question.py/practical_question_2.py) | **Harmonic Series (V2)** | Compact input/output implementation of the harmonic series |
+| `03` | [`practical_question_3.py`](practical_question.py/practical_question_3.py) | **Matrix Addition** | Adds two $3 \times 3$ matrices element-by-element using nested loops |
+| `04` | [`practical_question_4.py`](practical_question.py/practical_question_4.py) | **Palindrome String** | Checks whether a user-entered string is a palindrome via slicing (`[::-1]`) |
 
-| File | Description |
-| :--- | :--- |
-| [`question_number_1.py`](practice_question.py/question_number_1.py) | Prints the multiplication table (1–10) of a given number |
-| [`question_number_3.py`](practice_question.py/question_number_3.py) | Prints prime numbers from 1 to 500 |
-| [`question_number_4.py`](practice_question.py/question_number_4.py) | Finds all factors of a user-provided number |
-| [`question_number_5.py`](practice_question.py/question_number_5.py) | Calculates the factorial of a number using iteration |
-| [`question_number_6.py`](practice_question.py/question_number_6.py) | Checks if a given input is a palindrome |
-| [`question_number_20.py`](practice_question.py/question_number_20.py) | Displays a formatted monthly calendar using `calendar` |
+---
+
+## 📘 Practice Questions
+
+**Progress:** `███████████████░░░░░` **73%** (`22 / 30` completed)
+
+<details open>
+<summary><b>🔢 Core Python & Math Logic (6 Scripts)</b></summary>
+
+| File | Challenge | Concept Used |
+| :--- | :--- | :--- |
+| [`question_number_1.py`](practice_question.py/question_number_1.py) | Multiplication Table | `for` loop (`1` to `10`) |
+| [`question_number_3.py`](practice_question.py/question_number_3.py) | Prime Numbers (`1–500`) | Nested loops & `for-else` |
+| [`question_number_4.py`](practice_question.py/question_number_4.py) | Factors of a Number | Modulo operator (`%`) |
+| [`question_number_5.py`](practice_question.py/question_number_5.py) | Factorial Calculator | Iterative multiplication |
+| [`question_number_6.py`](practice_question.py/question_number_6.py) | Palindrome Checker | String reversal (`[::-1]`) |
+| [`question_number_20.py`](practice_question.py/question_number_20.py) | Monthly Calendar | Built-in `calendar` module |
 
 </details>
 
 <details>
-<summary><b>⭐ Star, Number & String Patterns (11 scripts)</b></summary>
+<summary><b>⭐ Star, Number & Word Patterns (11 Scripts)</b></summary>
 
-| File | Pattern Output |
+| File | Pattern Style |
 | :--- | :--- |
 | [`question_number_2.py`](practice_question.py/question_number_2.py) | Centered star pyramid (`*`) |
-| [`question_number_10.py`](practice_question.py/question_number_10.py) | Repeating row-number triangle (`1`, `2 2`, ..., `5 5 5 5 5`) |
-| [`question_number_11.py`](practice_question.py/question_number_11.py) | Inverted `1`s triangle |
-| [`question_number_12.py`](practice_question.py/question_number_12.py) | Right-angled star triangle (nested loops) |
-| [`question_number_13.py`](practice_question.py/question_number_13.py) | Right-angled star triangle (string multiplication) |
+| [`question_number_10.py`](practice_question.py/question_number_10.py) | Repeating number triangle (`1`, `2 2`, ..., `5 5 5 5 5`) |
+| [`question_number_11.py`](practice_question.py/question_number_11.py) | Inverted `1`s half-pyramid |
+| [`question_number_12.py`](practice_question.py/question_number_12.py) | Left-aligned star triangle (nested loops) |
+| [`question_number_13.py`](practice_question.py/question_number_13.py) | Left-aligned star triangle (Pythonic `"* " * j`) |
 | [`question_number_14.py`](practice_question.py/question_number_14.py) | Inverted star triangle |
 | [`question_number_15.py`](practice_question.py/question_number_15.py) | Inverted centered star pyramid |
-| [`question_number_16.py`](practice_question.py/question_number_16.py) | Multiplication triangle (`i * j`) |
+| [`question_number_16.py`](practice_question.py/question_number_16.py) | Multiplication table triangle (`i * j`) |
 | [`question_number_17.py`](practice_question.py/question_number_17.py) | Reverse countdown number triangle (`5 4 3 2 1` → `1`) |
 | [`question_number_18.py`](practice_question.py/question_number_18.py) | Progressive word pyramid (`P` → `Python`) |
-| [`question_number_19.py`](practice_question.py/question_number_19.py) | Half-diamond sideways star pyramid |
+| [`question_number_19.py`](practice_question.py/question_number_19.py) | Sideways half-diamond star pattern |
 
 </details>
 
 <details>
-<summary><b>🎮 Games, Graphics & External Library Demos (5 scripts)</b></summary>
+<summary><b>🎮 Mini-Games, Graphics & API Experiments (5 Scripts)</b></summary>
 
 | File | Description | Dependencies |
 | :--- | :--- | :--- |
-| [`question_number_7.py`](practice_question.py/question_number_7.py) | Phone number carrier lookup & interactive HTML map (`location.html`) | `phonenumbers`, `opencage`, `folium` *(requires OpenCage API key)* |
-| [`question_number_8.py`](practice_question.py/question_number_8.py) | Parametric red heart curve drawn with `turtle` | Standard Library (`math`, `turtle`) |
-| [`question_number_9.py`](practice_question.py/question_number_9.py) | **Snake Game** controlled with arrow keys | Standard Library (`turtle`, `random`) |
-| [`question_number_21.py`](practice_question.py/question_number_21.py) | Displays a neat student marks table in the terminal | `prettytable` |
-| [`question_number_22.py`](practice_question.py/question_number_22.py) | IP geolocation sender & phone validation API template | `geocoder`, `requests` *(requires endpoint/API key)* |
+| [`question_number_7.py`](practice_question.py/question_number_7.py) | Phone carrier lookup & interactive map (`location.html`) | `phonenumbers`, `opencage`, `folium` |
+| [`question_number_8.py`](practice_question.py/question_number_8.py) | Parametric red heart curve with `turtle` | Standard Library (`turtle`, `math`) |
+| [`question_number_9.py`](practice_question.py/question_number_9.py) | Playable **Snake Game** using arrow keys | Standard Library (`turtle`, `random`) |
+| [`question_number_21.py`](practice_question.py/question_number_21.py) | Clean ASCII student marks table | `prettytable` |
+| [`question_number_22.py`](practice_question.py/question_number_22.py) | IP geolocation & phone validation API template | `geocoder`, `requests` |
 
 </details>
 
-> **Note:** `question_number_23.py` through `question_number_30.py` are empty placeholder files reserved for upcoming practice problems.
+> [!NOTE]
+> `question_number_23.py` through `question_number_30.py` are empty placeholder files ready for future solutions.
 
 ---
 
 ## 🚀 Getting Started
 
-### 1. Clone the Repository
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/Dilkhush-30/Python.git
 cd Python
 ```
 
-### 2. Run Any Standard-Library Script
-
-Most scripts (including all animations, practicals, pattern programs, and the Snake Game) require **zero external packages**—just Python 3 with `tkinter`/`turtle` support:
+### 2️⃣ Run Standard-Library Scripts (No Extra Setup)
 
 ```bash
-# Run an animation
+# Launch the Animated Galaxy
 python Animation/Animation_4.py
 
 # Play the Snake Game
 python practice_question.py/question_number_9.py
 
-# Run a practical question
+# Run 3x3 Matrix Addition
 python practical_question.py/practical_question_3.py
 ```
 
-### 3. Optional Packages (for Specific Utility Scripts)
-
-If you want to run `question_number_7.py`, `question_number_21.py`, or `question_number_22.py`, install the extra packages they import:
+### 3️⃣ Install Optional Packages (Only for Q7, Q21 & Q22)
 
 ```bash
 pip install prettytable phonenumbers opencage folium geocoder requests
 ```
 
-> Some scripts (`question_number_7.py`, `question_number_22.py`) contain placeholder API keys/URLs (`"your key"`, `"YOUR_API_KEY"`, `"https://your-server.com/location"`) that you'll need to replace with your own credentials before running.
+> [!IMPORTANT]
+> [`question_number_7.py`](practice_question.py/question_number_7.py) and [`question_number_22.py`](practice_question.py/question_number_22.py) use placeholder credentials (`"your key"`, `"YOUR_API_KEY"`, `"https://your-server.com/location"`). Replace them with your own keys/endpoints before running.
 
 ---
 
-## 🧰 Built With
+## 🧰 Tech Stack
 
-- **Language:** Python 3
-- **Standard Library:** `turtle`, `math`, `random`, `colorsys`, `calendar`, `time`
-- **Third-Party Libraries (select demos):** `prettytable`, `phonenumbers`, `opencage`, `folium`, `geocoder`, `requests`
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Turtle](https://img.shields.io/badge/Turtle_GUI-2E8B57?style=flat-square&logo=python&logoColor=white)
+![Folium](https://img.shields.io/badge/Folium-77B829?style=flat-square&logo=leaflet&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=flat-square&logo=python&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=flat-square&logo=pycharm&logoColor=white)
+
+</div>
 
 ---
 
 <div align="center">
 
-Made with ❤️ while learning & practicing Python by **[Dilkhush-30](https://github.com/Dilkhush-30)**
+Made with ❤️ by **[Dilkhush-30](https://github.com/Dilkhush-30)** • ⭐ **Star this repo** if you find it helpful!
+
+<a href="#top">⬆️ Back to Top</a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:1E3A8A,100:3776AB&height=100&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
